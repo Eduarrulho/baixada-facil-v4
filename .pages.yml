@@ -4,7 +4,7 @@ media:
 
 content:
   - name: articles
-    label: Notícias
+    label: "Notícias"
     type: collection
     path: src/content/articles
     filename: "{primary}/index.mdx"
@@ -12,59 +12,55 @@ content:
       fields: [ title, category, publishedTime, isMainHeadline ]
     fields:
       - name: title
-        label: Título da Notícia
+        label: "Título da Notícia"
         type: string
         required: true
       - name: description
-        label: Resumo / Linha Fina
+        label: "Resumo / Linha Fina"
         type: text
         required: true
       - name: cover
-        label: Imagem de Capa
+        label: "Imagem de Capa"
         type: image
         required: true
       - name: coverAlt
-        label: Legenda da Imagem (SEO)
+        label: "Legenda da Imagem (SEO)"
         type: string
       - name: category
-        label: Seção / Editoria
-        type: reference
-        options:
-          collection: categories
-          value: id
-          label: title
+        label: "Seção (municipios, menu-cultural, sustentabilidade)"
+        type: string
         required: true
       - name: publishedTime
-        label: Data de Publicação
+        label: "Data de Publicação (AAAA-MM-DD)"
         type: string
         required: true
       - name: isMainHeadline
-        label: Destaque Principal (Manchete Grande)?
+        label: "Destaque Principal (Manchete Grande)"
         type: boolean
         default: false
       - name: isSubHeadline
-        label: Destaque Lateral (Coluna Direita)?
+        label: "Destaque Lateral (Coluna Direita)"
         type: boolean
         default: false
       - name: isDraft
-        label: Salvar como Rascunho?
+        label: "Salvar como Rascunho"
         type: boolean
         default: false
       - name: body
-        label: Texto da Matéria
+        label: "Texto da Matéria"
         type: rich-text
 
   - name: categories
-    label: Seções (Editorias)
+    label: "Seções (Editorias)"
     type: collection
     path: src/content/categories
     filename: "{primary}/index.json"
     fields:
       - name: title
-        label: Nome da Seção (ex: Municípios)
+        label: "Nome da Seção"
         type: string
         required: true
       - name: path
-        label: Slug da URL (ex: municipios)
+        label: "Slug da URL"
         type: string
         required: true
