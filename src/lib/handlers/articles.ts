@@ -32,7 +32,7 @@ export const articlesHandler = {
           article.data.isSubHeadline === true &&
           mainHeadline.id !== article.id
       )
-      .slice(0, 4);
+      .slice(0, 3);
 
     if (subHeadlines.length === 0)
       throw new Error(
